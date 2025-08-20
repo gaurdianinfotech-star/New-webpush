@@ -1,2 +1,1 @@
-# New-webpush
-Self-hosted Web Push Notification Server + WordPress plugin integration
+WebPush PRO server. Run npm install then npm start.
